@@ -1,2 +1,2 @@
-Welcome to the sandys-extras wiki!
-![Extras Banner](https://imgur.com/nYbC6yr)
+## Welcome to the Sandy's Extras wiki!
+![](https://i.imgur.com/nYbC6yr.png)
