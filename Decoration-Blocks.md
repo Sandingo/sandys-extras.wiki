@@ -11,6 +11,7 @@ The Podzol cousin of the Mycelium and Dirt paths.
 * Reverts to dirt when a solid block is placed above it.
 * Can be tilled with a hoe to make farmland.
 
+
 # Snow Blocks
 ## ![](https://i.imgur.com/BblANe7.png) Packed Snow
 * Crafted using regular Snow Blocks, as shown below.
@@ -25,3 +26,41 @@ The Podzol cousin of the Mycelium and Dirt paths.
 * As the recipe is a 1-to-1 output from Packed Snow, it also drops 8 Snowballs when mined without Silk Touch.
 
 ![](https://i.imgur.com/WM6lAXn.png)
+
+
+# Stone Blocks
+## ![](https://i.imgur.com/NGWJQMM.png) Stone Pillar
+* Can be crafted with Stone as shown below, or by cutting Stone in a Stonecutter.
+* Can be rotated like logs or Quartz Pillars.
+
+## ![](https://i.imgur.com/sLysJCy.png)
+
+## ![](https://i.imgur.com/gy88xaD.png)![](https://i.imgur.com/6GkIubN.png)![](https://i.imgur.com/tpkuULE.png) Stone Tiles
+* Can be crafted with Stone Bricks as shown below, or by cutting Stone/Stone Bricks in a Stonecutter.
+* Can be converted into Stair and Slab variants, the same way vanilla Stairs and Slabs are made.
+* Perfect for garden paving!
+ 
+![](https://i.imgur.com/vG5ftQ8.png)
+
+## ![](https://i.imgur.com/qu4ezJr.png)![](https://i.imgur.com/FV8NvCv.png) Tuff Stairs and Slabs
+* Made with Tuff (wow!) in the same way vanilla Stairs and Slabs are made.
+
+## ![](https://i.imgur.com/uKaf9lz.png)![](https://i.imgur.com/oKKNYlh.png) Calcite Stairs and Slabs
+* Made with Calcite (wow! x2) in the same way vanilla Stairs and Slabs are made.
+
+## ![](https://i.imgur.com/AkbsE2b.png)![](https://i.imgur.com/42OrtXA.png)![](https://i.imgur.com/YOY1l3P.png)![](https://i.imgur.com/wTpIhrG.png) Cryolite
+![](https://i.imgur.com/nOyZUh4.png)
+* Spawns naturally in Snowy Biomes in large spheres, or deep in a Snow Biome's Deepslate layer.
+* Can be converted into Wall, Stair and Slab variants.
+
+## ![](https://i.imgur.com/TRsmiTU.png)![](https://i.imgur.com/8Aw39FU.png)![](https://i.imgur.com/20rLw3H.png)![](https://i.imgur.com/ir5Z0n7.png) Polished Cryolite
+* Crafted with Cryolite as seen below, or by cutting Cryolite in a Stonecutter.
+* Can be converted into Wall, Stair and Slab variants.
+
+![](https://i.imgur.com/VxMMc00.png)
+
+## ![](https://i.imgur.com/KnbO51Y.png)![](https://i.imgur.com/anJAFgP.png)![](https://i.imgur.com/VTE0fB3.png)![](https://i.imgur.com/7nQjTVx.png) Cryolite Bricks
+* Crafted with Polished Cryolite as seen below, or by cutting Cryolite/Polished Cryolite in a Stonecutter.
+* Can be converted into Wall, Stair and Slab variants.
+
+![](https://i.imgur.com/31WN260.png)
