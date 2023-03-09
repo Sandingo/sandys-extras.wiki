@@ -5,3 +5,5 @@
   * [Path Blocks](https://github.com/Sandingo/sandys-extras/wiki/Decoration-Blocks#paths-blocks)
   * [Snow Blocks](https://github.com/Sandingo/sandys-extras/wiki/Decoration-Blocks#snow-blocks)
   * [Stone Blocks](https://github.com/Sandingo/sandys-extras/wiki/Decoration-Blocks#stone-blocks)
+* [Enchantments](https://github.com/Sandingo/sandys-extras/wiki/Enchantments#enchantments)
+  * [Curses](https://github.com/Sandingo/sandys-extras/wiki/Enchantments#curses)
