@@ -1,2 +1,7 @@
 ## Welcome to the Sandy's Extras wiki!
 ![](https://i.imgur.com/nYbC6yr.png)
+
+* [Decoration Blocks](https://github.com/Sandingo/sandys-extras/wiki/Decoration-Blocks)
+* * [Path Blocks](https://github.com/Sandingo/sandys-extras/wiki/Decoration-Blocks#paths-blocks)
+* * [Snow Blocks](https://github.com/Sandingo/sandys-extras/wiki/Decoration-Blocks#snow-blocks)
+* * [Stone Blocks](https://github.com/Sandingo/sandys-extras/wiki/Decoration-Blocks#stone-blocks)
