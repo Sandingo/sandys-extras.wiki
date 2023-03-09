@@ -29,14 +29,14 @@
 * Unlike it's armor equivalent, Copper Tools do not oxidize, and can't be waxed. (yet...)
 * During Thunderstorms, equipping Copper Tools can prove fatal, acting as a Lightning Rod. The more pieces the player has equipped, the higher the likelihood of getting struck.
 
-# ![](https://i.imgur.com/4mhncj5.png) Spears
+## ![](https://i.imgur.com/4mhncj5.png) Spears
 * Comes in all vanilla ore types, including Copper.
 * Has half the attack damage as Swords, but twice the attack speed, and a bonus **+1 Attack Range**.
 * Can be enchanted with the same enchants as a Sword.
 
 ![](https://i.imgur.com/CN52JLK.png)
 
-# ![](https://i.imgur.com/R5pWPrw.png) Scythes
+## ![](https://i.imgur.com/R5pWPrw.png) Scythes
 * Comes in all vanilla ore types, including Copper.
 * Can be used like Hoes, with an additional effect of being able to harvest crops on right-click. Each crop harvested deals a point of damage to the Scythe.
   * Each tier of Scythe harvests a different range of crops.
@@ -47,7 +47,7 @@
 
 ![](https://i.imgur.com/2ZNQgD6.png)
 
-# ![](https://i.imgur.com/kgMwoEX.png) Hammers
+## ![](https://i.imgur.com/kgMwoEX.png) Hammers
 * Comes in all vanilla ore types, including Copper.
 * Can be used like Pickaxes, with an additional effect of converting certain block-types into more smaller components. A list of examples is shown below:
   * Cobblestone -> Gravel
