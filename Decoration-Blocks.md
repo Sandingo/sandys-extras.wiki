@@ -1,4 +1,4 @@
-# Paths Blocks
+# Path Blocks
 ## ![](https://i.imgur.com/ny6evPm.png) Mycelium Path
 A path equivalent for Mycelium blocks!
 * Made by right-clicking Mycelium with a shovel.
