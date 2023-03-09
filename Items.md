@@ -29,6 +29,9 @@
 
 ![](https://i.imgur.com/bfSmdhg.png)
 
+## Rose Quartz
+* Spawning in the overworld, Rose Quartz can be harvested from Rose Quartz Crystals when mining without silk-touch.
+* Can be used to craft Rose Quartz Hearts, Blocks of Rose Quartz, and Arcane Tables.
 
 # Utility
 ## ![](https://i.imgur.com/bFkYPdf.png) Knapsack
@@ -38,5 +41,21 @@
 
 ![](https://i.imgur.com/94bMQ09.png)
 
+## Bucket of Snail
 
-# Food
+# Food/Consumables
+## Fried Egg
+## Baked Apple
+## Apple Pie
+## Calamari
+## Seafood Medley
+## Spicy Pepper
+## Sweet Pepper Jam
+## Raw Frog Leg
+## Cooked Frog Leg
+## Golden Frog Leg
+## Rose Quartz Heart
+
+# Potions
+## Potion of Recalling
+## Potion of Stride
