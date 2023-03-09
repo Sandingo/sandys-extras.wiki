@@ -9,6 +9,27 @@
 
 ![](https://i.imgur.com/DqwOLYx.png)
 
+## ![](https://i.imgur.com/69PF8be.png) Copper Nugget
+* Can be converted from and into Copper Ingots
+* Can be obtained from smelting Copper Armor/Tools
+* Also a possible drop from regular Geodes.
+
+![](https://i.imgur.com/QSMirrK.png)
+
+## ![](https://i.imgur.com/m8tIx0G.png) Diamond Nugget
+* Can be converted from and into Diamonds.
+* Can be obtained from smelting Diamond Armor/Tools
+* Also a possible drop from regular Geodes and Deepslate Geodes.
+
+![](https://i.imgur.com/d5FZgdc.png)
+
+## ![](https://i.imgur.com/L2ilE5z.png) Netherite Nugget
+* Can be converted from and into Netherite Ingots.
+* Can be obtained from smelting Netherite Armor/Tools (Horrible decision)
+
+![](https://i.imgur.com/bfSmdhg.png)
+
+
 # Utility
 ## ![](https://i.imgur.com/bFkYPdf.png) Knapsack
 * Backpacks! (Wow!)
@@ -16,3 +37,6 @@
   * Of course, Knapsacks cannot be placed in other Knapsacks. (silly)
 
 ![](https://i.imgur.com/94bMQ09.png)
+
+
+# Food
