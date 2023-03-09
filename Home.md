@@ -7,5 +7,6 @@
   * [Stone Blocks](https://github.com/Sandingo/sandys-extras/wiki/Decoration-Blocks#stone-blocks)
 * [Armor and Tools](https://github.com/Sandingo/sandys-extras/wiki/Armor-and-Tools)
   * [Armor](https://github.com/Sandingo/sandys-extras/wiki/Armor-and-Tools#armor)
+  * [Tools](https://github.com/Sandingo/sandys-extras/wiki/Armor-and-Tools#tools)
 * [Enchantments](https://github.com/Sandingo/sandys-extras/wiki/Enchantments#enchantments)
   * [Curses](https://github.com/Sandingo/sandys-extras/wiki/Enchantments#curses)
