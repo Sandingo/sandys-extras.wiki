@@ -11,6 +11,11 @@ The Podzol cousin of the Mycelium and Dirt paths.
 * Reverts to dirt when a solid block is placed above it.
 * Can be tilled with a hoe to make farmland.
 
+# Foliage
+## ![](https://i.imgur.com/WE6pjNO.png) Mycelium Stalks
+* Made by using Bonemeal onto Mycelium.
+* When walked in, the player's jump height and speed are halved.
+
 
 # Snow Blocks
 ## ![](https://i.imgur.com/BblANe7.png) Packed Snow
