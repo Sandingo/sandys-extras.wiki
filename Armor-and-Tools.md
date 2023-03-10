@@ -10,13 +10,13 @@
 * During Thunderstorms, wearing Copper Armor can prove fatal, acting as a Lightning Rod. The more pieces the player is wearing, the higher the likelihood of getting struck.
 
 ## ![](https://i.imgur.com/enxnSNs.png) Snail Shell Chestplate
-* Crafted with [Shell Shards](https://github.com/Sandingo/sandys-extras/wiki/Items#-shell-shard), obtained from Snails upon growing up, the same way chestplates are typically crafted.
+* Crafted with [Shell Shards](https://github.com/Sandingo/sandys-extras/wiki/Items#-shell-shard), obtained from [Snails](https://github.com/Sandingo/sandys-extras/wiki/Entities#-snail) upon growing up, the same way chestplates are typically crafted.
 * Grants ![](https://i.imgur.com/LqdOn0f.png)![](https://i.imgur.com/LqdOn0f.png)![](https://i.imgur.com/PBYuna7.png) armor points when worn, plus an additional +1 Armor Toughness, and +1 Knockback Resistance.
 * Durability is comparable to Turtle Shells.
 * After taking damage while equipped, the player will be given Resistance II for 15 seconds, making subsequent incoming damage deal less.
 
 ## ![](https://i.imgur.com/nftnq0X.png) Flower Crown
-* Obtained from Fairies after achieving maximum friendship with one.
+* Obtained from [Fairies](https://github.com/Sandingo/sandys-extras/wiki/Entities#-fairy) after achieving maximum friendship with one.
 * Grants only ![](https://i.imgur.com/PBYuna7.png) armor point when equipped, but has greater enchantability than Gold.
   * Can be composted, _if you're cruel_.
 
