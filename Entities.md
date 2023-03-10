@@ -5,6 +5,8 @@
 * Adult Snails passively produce [Mucus](https://github.com/Sandingo/sandys-extras/wiki/Items#-mucus) every 5 minutes. When fed Brown Mushrooms, the wait time for the next production reduces roughly 20-30 seconds.
 * Bred with Red Mushrooms, when babies are fed more Red Mushrooms, their growth may be increased.
 * When a baby Snail reaches maturity, they may drop 1-3 [Shell Shards](https://github.com/Sandingo/sandys-extras/wiki/Items#-shell-shard), used to craft [Snail Shell Chestplates](https://github.com/Sandingo/sandys-extras/wiki/Armor-and-Tools#-snail-shell-chestplate).
+* Can be picked up and transported with an empty bucket, granting the player a [Bucket of Snail](https://github.com/Sandingo/sandys-extras/wiki/Items#bucket-of-snail)
+* A special texture will be shown if a Snail is renamed to "Gary".
 * Drops nothing upon death.
 
 ## ![](https://i.imgur.com/7NZSVQY.png) Mud Golem
@@ -26,6 +28,7 @@
    * Depending on how much they like the player, the next time they can be attracted by a Poppy will be anywhere from 1 to 3 days.
    * When a player achieves maximum friendship with a Fairy, they will be gifted with a [Flower Crown](https://github.com/Sandingo/sandys-extras/wiki/Armor-and-Tools#-flower-crown), as a token.
 * When attacked on Easy or higher, Fairies will call allies and attack back using a projectile, dealing 1 ![](https://i.imgur.com/si0D0Nh.png) of damage per hit.
+* A special texture will be shown if a Fairy is renamed to "Cirno".
 * Drops nothing upon death.
 
 
