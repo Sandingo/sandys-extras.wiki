@@ -1,3 +1,4 @@
+* [Home](https://github.com/Sandingo/sandys-extras/wiki)
 * [Decoration Blocks](https://github.com/Sandingo/sandys-extras/wiki/Decoration-Blocks)
   * [Path Blocks](https://github.com/Sandingo/sandys-extras/wiki/Decoration-Blocks#paths-blocks)
   * [Foliage](https://github.com/Sandingo/sandys-extras/wiki/Decoration-Blocks#foliage)
