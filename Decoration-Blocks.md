@@ -15,6 +15,7 @@ The Podzol cousin of the Mycelium and Dirt paths.
 ## ![](https://i.imgur.com/WE6pjNO.png) Mycelium Stalks
 * Made by using Bonemeal onto Mycelium.
 * When walked in, the player's jump height and speed are halved.
+* Drops itself when mined, regardless of tool.
 
 
 # Snow Blocks
