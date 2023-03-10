@@ -3,6 +3,7 @@
 
 * [Decoration Blocks](https://github.com/Sandingo/sandys-extras/wiki/Decoration-Blocks)
   * [Path Blocks](https://github.com/Sandingo/sandys-extras/wiki/Decoration-Blocks#paths-blocks)
+  * [Foliage](https://github.com/Sandingo/sandys-extras/wiki/Decoration-Blocks#foliage)
   * [Snow Blocks](https://github.com/Sandingo/sandys-extras/wiki/Decoration-Blocks#snow-blocks)
   * [Stone Blocks](https://github.com/Sandingo/sandys-extras/wiki/Decoration-Blocks#stone-blocks)
 * [Armor and Tools](https://github.com/Sandingo/sandys-extras/wiki/Armor-and-Tools)
