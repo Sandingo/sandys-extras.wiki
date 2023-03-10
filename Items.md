@@ -29,9 +29,9 @@
 
 ![](https://i.imgur.com/bfSmdhg.png)
 
-## Rose Quartz
+## ![](https://i.imgur.com/cxbaqaS.png) Rose Quartz
 * Spawning in the overworld, Rose Quartz can be harvested from Rose Quartz Crystals when mining without silk-touch.
-* Can be used to craft Rose Quartz Hearts, Blocks of Rose Quartz, and Arcane Tables.
+* Can be used to craft [Rose Quartz Hearts](https://github.com/Sandingo/sandys-extras/wiki/Items#rose-quartz-heart), [Blocks of Rose Quartz](https://github.com/Sandingo/sandys-extras/wiki/Decoration-Blocks#-block-of-rose-quartz), and [Arcane Tables](https://github.com/Sandingo/sandys-extras/wiki/Decoration-Blocks#-arcane-table).
 
 # Utility
 ## ![](https://i.imgur.com/bFkYPdf.png) Knapsack
