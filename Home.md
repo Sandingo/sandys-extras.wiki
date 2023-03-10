@@ -6,6 +6,7 @@
   * [Foliage](https://github.com/Sandingo/sandys-extras/wiki/Decoration-Blocks#foliage)
   * [Snow Blocks](https://github.com/Sandingo/sandys-extras/wiki/Decoration-Blocks#snow-blocks)
   * [Stone Blocks](https://github.com/Sandingo/sandys-extras/wiki/Decoration-Blocks#stone-blocks)
+  * [Miscellaneous](https://github.com/Sandingo/sandys-extras/wiki/Decoration-Blocks#miscellaneous)
 * [Armor and Tools](https://github.com/Sandingo/sandys-extras/wiki/Armor-and-Tools)
   * [Armor](https://github.com/Sandingo/sandys-extras/wiki/Armor-and-Tools#armor)
   * [Tools](https://github.com/Sandingo/sandys-extras/wiki/Armor-and-Tools#tools)
