@@ -70,3 +70,9 @@ The Podzol cousin of the Mycelium and Dirt paths.
 * Can be converted into Wall, Stair and Slab variants.
 
 ![](https://i.imgur.com/31WN260.png)
+
+# Miscellaneous
+## ![](https://i.imgur.com/SGpgwJn.png) Block of Rose Quartz
+## ![](https://i.imgur.com/3Qfevl1.png) Glow Glass
+## ![](https://i.imgur.com/LVmXwLU.png) Arcane Table
+## ![](https://i.imgur.com/S9kuULL.png) End Iron Ore 
