@@ -73,6 +73,27 @@ The Podzol cousin of the Mycelium and Dirt paths.
 
 # Miscellaneous
 ## ![](https://i.imgur.com/SGpgwJn.png) Block of Rose Quartz
+* Crafted with 9 [Rose Quartz](https://github.com/Sandingo/sandys-extras/wiki/Items#rose-quartz), and can be converted back.
+* Gives off a natural light level of 7.
+* Can be rotated like logs.
+
+![](https://i.imgur.com/pcILxpH.png)
+
 ## ![](https://i.imgur.com/3Qfevl1.png) Glow Glass
+* Crafted with 4 [Rose Quartz](https://github.com/Sandingo/sandys-extras/wiki/Items#rose-quartz) and 1 Glass.
+* Drops nothing if broken without Silk-Touch.
+* Gives off a natural light level of 7.
+* When a Beacon beam passes through this block, the beam will change color to a deep pink color.
+
+![](https://i.imgur.com/ZzwIhOH.png)
+
 ## ![](https://i.imgur.com/LVmXwLU.png) Arcane Table
-## ![](https://i.imgur.com/S9kuULL.png) End Iron Ore 
+* Crafted with 3 Crying Obsidian, 3 Polished Andesite, 1 Book and 1 [Rose Quartz](https://github.com/Sandingo/sandys-extras/wiki/Items#rose-quartz).
+* Currently, has no use. Looks pretty doe!
+
+![](https://i.imgur.com/Xs7RjFl.png)
+
+## ![](https://i.imgur.com/S9kuULL.png) End Iron Ore
+* Spawns in the End, in a similar fashion to Nether Gold Ore.
+* Drops 2-6 Iron Nuggets if mined without Silk-Touch.
+* Cooking End Iron Ore in a furnace will guarantee 1 Iron Ingot to be harvested from it.
