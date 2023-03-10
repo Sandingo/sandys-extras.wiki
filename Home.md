@@ -16,3 +16,6 @@
   * [Potions](https://github.com/Sandingo/sandys-extras/wiki/Items#potions)
 * [Enchantments](https://github.com/Sandingo/sandys-extras/wiki/Enchantments#enchantments)
   * [Curses](https://github.com/Sandingo/sandys-extras/wiki/Enchantments#curses)
+* [Entities](https://github.com/Sandingo/sandys-extras/wiki/Entities)
+  * [Passive Mobs](https://github.com/Sandingo/sandys-extras/wiki/Entities#passive-mobs)
+  * [Neutral Mobs](https://github.com/Sandingo/sandys-extras/wiki/Entities#neutral-mobs)
