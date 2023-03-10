@@ -72,6 +72,11 @@ The Podzol cousin of the Mycelium and Dirt paths.
 ![](https://i.imgur.com/31WN260.png)
 
 # Miscellaneous
+
+## ![](https://i.imgur.com/LgVepHr.png) Rose Quartz Crystals
+* Spawning naturally in the overworld's caves under complete darkness.
+* When mined without Silk-Touch, drops 2-3 [Rose Quartz](https://github.com/Sandingo/sandys-extras/wiki/Items#rose-quartz). These drops are affected by Fortune.
+
 ## ![](https://i.imgur.com/SGpgwJn.png) Block of Rose Quartz
 * Crafted with 9 [Rose Quartz](https://github.com/Sandingo/sandys-extras/wiki/Items#rose-quartz), and can be converted back.
 * Gives off a natural light level of 7.
